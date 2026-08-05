@@ -35,6 +35,127 @@
   box-sizing: border-box;
 }
 
+.hero__copy--split {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  align-content: stretch;
+  gap: 28px;
+  padding: 16px 0 28px;
+}
+
+.hero__copy--split .hero__copy-body {
+  min-height: 0;
+}
+
+/* верхня половина стиснута карткою — трохи компактніша типографіка */
+.hero__copy--split .hero__copy-body h1 {
+  font-size: clamp(38px, 4.6vw, 72px) !important;
+  margin-bottom: 20px !important;
+}
+
+.hero__copy--split .hero__copy-body .lead {
+  font-size: clamp(16px, 1.45vw, 21px);
+  max-width: 560px;
+}
+
+.hero__copy--split .hero__copy-body .actions {
+  margin-top: 26px;
+}
+
+/* нижня половина: картка-перехід у хаб */
+.hero__hub {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background:
+    linear-gradient(135deg, rgba(0, 245, 255, 0.07), rgba(255, 43, 214, 0.07));
+  text-align: left;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero__hub:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 245, 255, 0.45);
+  box-shadow: 0 0 28px rgba(0, 245, 255, 0.18);
+}
+
+.hero__hub-label {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.hero__hub-title {
+  font-size: clamp(19px, 1.8vw, 24px);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.hero__hub-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.hero__hub-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  color: var(--accent);
+  font-weight: 900;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.hero__hub-arrow {
+  transition: transform 0.2s ease;
+}
+
+.hero__hub:hover .hero__hub-arrow {
+  transform: translateX(4px);
+}
+
+/* низькі екрани ноутбуків: два блоки мають вміститися в 100svh */
+@media (min-width: 981px) and (max-height: 820px) {
+  .hero__copy--split {
+    gap: 20px;
+    padding: 12px 0 20px;
+  }
+
+  .hero__copy--split .hero__copy-body h1 {
+    font-size: clamp(30px, 3.4vw, 46px) !important;
+    margin-bottom: 14px !important;
+  }
+
+  .hero__copy--split .hero__copy-body .lead {
+    font-size: 16px;
+  }
+
+  .hero__copy--split .hero__copy-body .actions {
+    margin-top: 18px;
+  }
+
+  .hero__hub {
+    padding: 16px 18px;
+  }
+
+  .hero__hub-text {
+    font-size: 14px;
+  }
+
+  .hero__hub-cta {
+    margin-top: 6px;
+  }
+}
+
 .hero__copy-body {
   display: flex;
   flex-direction: column;
@@ -158,10 +279,37 @@
     max-width: none;
     padding: 12px 0 28px;
   }
+
+  .hero__copy--split {
+    grid-template-rows: auto auto;
+    gap: 28px;
+    padding: 12px 0 28px;
+  }
+
+  /* на мобільному колонки складаються — типографіку не тиснемо */
+  .hero__copy--split .hero__copy-body h1 {
+    font-size: clamp(52px, 6.2vw, 92px) !important;
+    margin-bottom: 24px !important;
+  }
+
+  .hero__copy--split .hero__copy-body .lead {
+    font-size: clamp(19px, 1.85vw, 26px);
+    max-width: 620px;
+  }
+
+  .hero__copy--split .hero__copy-body .actions {
+    margin-top: 34px;
+  }
+
+  .hero__hub {
+    text-align: center;
+    justify-items: center;
+  }
 }
 
 @media (max-width: 680px) {
-  .hero__copy-body h1 {
+  .hero__copy-body h1,
+  .hero__copy--split .hero__copy-body h1 {
     font-size: clamp(40px, 12vw, 60px) !important;
   }
 

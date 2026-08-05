@@ -1,6 +1,7 @@
 import type { SiteContent } from "@/data/types";
 
 const TELEGRAM = "https://t.me/SpiritUrban";
+const HUB = "https://spiriturban.github.io/hub/";
 
 export const ukContent: SiteContent = {
   meta: {
@@ -24,6 +25,15 @@ export const ukContent: SiteContent = {
           variant: "primary",
         },
       ],
+      hub: {
+        label: "Мої продукти",
+        title: "Хаб додатків і сервісів",
+        text: "Вебінструменти, які я створюю й використовую у щоденній роботі над проєктами.",
+        action: {
+          label: "Відкрити хаб",
+          url: HUB,
+        },
+      },
     },
     {
       type: "pain",

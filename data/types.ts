@@ -4,6 +4,13 @@ export type Action = {
   variant?: "primary" | "";
 };
 
+export type HeroHub = {
+  label?: string;
+  title: string;
+  text: string;
+  action: Action;
+};
+
 export type HeroBlock = {
   type: "hero";
   label: string;
@@ -12,6 +19,7 @@ export type HeroBlock = {
   image: string;
   imageAlt: string;
   actions: Action[];
+  hub?: HeroHub;
 };
 
 export type PainBlock = {
