@@ -1,3 +1,4 @@
+import "@/styles/sections/home-art.css";
 import { BlockRenderer } from "@/components/BlockRenderer";
 import { SetHtmlLang } from "@/components/SetHtmlLang";
 import { getSiteContent } from "@/data/content";
@@ -9,7 +10,7 @@ export function SitePage({ locale }: { locale: Locale }) {
   return (
     <>
       <SetHtmlLang locale={locale} />
-      <main>
+      <main className="home-page">
         {blocks.map((block, index) => (
           <BlockRenderer key={`${block.type}-${index}`} block={block} />
         ))}

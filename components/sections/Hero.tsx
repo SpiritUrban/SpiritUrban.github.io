@@ -1,3 +1,4 @@
+import { ResourceArt } from "./ResourceArt";
 import { HudNav } from "@/components/HudNav";
 import type { HeroBlock } from "@/data/types";
 import "@/styles/sections/hero.css";
@@ -28,6 +29,7 @@ export function Hero({ block }: { block: HeroBlock }) {
           </div>
           {block.hub && (
             <a className="hero__hub" href={block.hub.action.url}>
+              <ResourceArt id="hub" />
               {block.hub.label && (
                 <span className="hero__hub-label">{block.hub.label}</span>
               )}

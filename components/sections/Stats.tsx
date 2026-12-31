@@ -1,3 +1,4 @@
+import { Scene } from "./HomeArt";
 import type { StatsBlock } from "@/data/types";
 
 export function Stats({ block }: { block: StatsBlock }) {
@@ -7,9 +8,12 @@ export function Stats({ block }: { block: StatsBlock }) {
         <p className="eyebrow">{block.label}</p>
         <h2>{block.title}</h2>
 
-        <div className="case-intro">
-          <p className="case-intro__name">{block.projectName}</p>
-          <p className="section-text case-intro__text">{block.text}</p>
+        <div className="case-intro home-pair">
+          <div>
+            <p className="case-intro__name">{block.projectName}</p>
+            <p className="section-text case-intro__text">{block.text}</p>
+          </div>
+          <Scene kind="routes" />
         </div>
 
         <div className="stats">

@@ -1,3 +1,4 @@
+import { MiniArt } from "./HomeArt";
 import type { PricingBlock } from "@/data/types";
 import "@/styles/sections/pricing.css";
 
@@ -10,11 +11,12 @@ export function PricingSection({ block }: { block: PricingBlock }) {
         <p className="section-text">{block.text}</p>
 
         <div className="pricing-grid">
-          {block.items.map((item) => (
+          {block.items.map((item, index) => (
             <article
               key={item.title}
               className={`pricing-card${item.highlighted ? " pricing-card--accent" : ""}`}
             >
+              <MiniArt kind={index + 4} />
               <h3>{item.title}</h3>
               <p className="pricing-card__price">{item.price}</p>
               <p className="pricing-card__desc">{item.description}</p>
