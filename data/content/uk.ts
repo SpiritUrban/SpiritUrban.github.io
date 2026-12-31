@@ -30,6 +30,10 @@ export const ukContent: SiteContent = {
           label: "Портфоліо",
           url: destinations.portfolio,
         },
+        {
+          label: "Курс MilTech",
+          url: destinations.academy,
+        },
       ],
       hub: {
         label: "Мої продукти",

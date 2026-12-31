@@ -44,6 +44,18 @@ export function Resources({ locale }: { locale: Locale }) {
       <div className="container">
         <p className="eyebrow">{uk ? "Мої ресурси" : "My resources"}</p>
         <h2 id="work-title">{uk ? "Проєкти та навчання" : "Projects and learning"}</h2>
+        <a className="academy-feature" href={urls.academy}>
+          <div>
+            <span className="academy-feature__label">{uk ? "Авторський курс" : "My course"} · MilTech</span>
+            <h3>STRONGEST Academy</h3>
+            <p>{uk
+              ? "Розберіть одну задачу на C++, Python і TypeScript. Порівняйте рішення й переходьте до практики з комп’ютерного зору та робототехніки."
+              : "Solve the same problem in C++, Python and TypeScript. Compare the solutions, then explore computer vision and robotics."}</p>
+            <strong>{uk ? "Перейти до академії" : "Visit the academy"} →</strong>
+            <small>{uk ? "Вхід за обліковим записом" : "Taught in Ukrainian · Sign-in required"}</small>
+          </div>
+          <img src="/assets/img/miltech.webp" alt={uk ? "Карта курсів академії" : "Academy course map"} width="1360" height="820" loading="lazy" />
+        </a>
         <ul className="work-links__grid">
           {items.map((item) => {
             const [title, text] = item[locale];

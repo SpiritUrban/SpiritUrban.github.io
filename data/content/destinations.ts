@@ -1,4 +1,5 @@
 export const destinations = {
+  academy: "https://miltech-lyart.vercel.app/#/specializations",
   portfolio: "https://spiriturban.github.io/projects/",
   hub: {
     uk: "https://spiriturban.github.io/hub/",

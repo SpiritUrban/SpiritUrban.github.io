@@ -30,6 +30,10 @@ export const enContent: SiteContent = {
           label: "Portfolio",
           url: destinations.portfolio,
         },
+        {
+          label: "MilTech course",
+          url: destinations.academy,
+        },
       ],
       hub: {
         label: "My products",
