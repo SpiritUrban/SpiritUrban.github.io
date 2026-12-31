@@ -2,6 +2,8 @@ import type { Locale } from "@/lib/i18n/config";
 import { destinations as urls } from "@/data/content/destinations";
 import "@/styles/sections/resources.css";
 
+import { ResourceArt } from "./ResourceArt";
+
 const items = [
   {
     id: "portfolio",
@@ -47,9 +49,13 @@ export function Resources({ locale }: { locale: Locale }) {
             const [title, text] = item[locale];
             const href = item.id === "hub" ? urls.hub[locale] : urls[item.id];
             return (
-              <li key={item.id}>
+              <li key={item.id} data-resource={item.id}>
                 <a href={href}>
-                  <h3>{title}<span aria-hidden="true">↗</span></h3>
+                  <div className="resource-visual" aria-hidden="true">
+                    <ResourceArt id={item.id} />
+                    <span>↗</span>
+                  </div>
+                  <h3>{title}</h3>
                   <p>{text}</p>
                   {!uk && item.id !== "hub" && item.id !== "books" && <small>In Ukrainian</small>}
                 </a>
