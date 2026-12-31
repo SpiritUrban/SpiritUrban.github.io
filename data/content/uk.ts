@@ -1,7 +1,9 @@
 import type { SiteContent } from "@/data/types";
 
+import { destinations } from "./destinations";
+
 const TELEGRAM = "https://t.me/SpiritUrban";
-const HUB = "https://spiriturban.github.io/hub/";
+const HUB = destinations.hub.uk;
 
 export const ukContent: SiteContent = {
   meta: {
@@ -24,11 +26,15 @@ export const ukContent: SiteContent = {
           url: TELEGRAM,
           variant: "primary",
         },
+        {
+          label: "Портфоліо",
+          url: destinations.portfolio,
+        },
       ],
       hub: {
         label: "Мої продукти",
         title: "Хаб додатків і сервісів",
-        text: "Вебінструменти, які я створюю й використовую у щоденній роботі над проєктами.",
+        text: "Програми для комп’ютера й вебінструменти для роботи з файлами, кодом та сайтами.",
         action: {
           label: "Відкрити хаб",
           url: HUB,
@@ -73,6 +79,10 @@ export const ukContent: SiteContent = {
         url: "https://my-transfer.com.ua/",
         variant: "primary",
       },
+    },
+    {
+      type: "resources",
+      locale: "uk",
     },
     {
       type: "process",

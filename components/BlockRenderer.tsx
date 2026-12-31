@@ -6,6 +6,7 @@ import { Stats } from "./sections/Stats";
 import { ProcessSection } from "./sections/ProcessSection";
 import { PricingSection } from "./sections/PricingSection";
 import { TrustSection } from "./sections/TrustSection";
+import { Resources } from "./sections/Resources";
 import { CTA } from "./sections/CTA";
 
 export function BlockRenderer({ block }: { block: Block }) {
@@ -18,6 +19,8 @@ export function BlockRenderer({ block }: { block: Block }) {
       return <SolutionSection block={block} />;
     case "stats":
       return <Stats block={block} />;
+    case "resources":
+      return <Resources locale={block.locale} />;
     case "process":
       return <ProcessSection block={block} />;
     case "pricing":

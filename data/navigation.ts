@@ -103,6 +103,12 @@ export const navEntries: NavEntry[] = [
   },
   {
     type: "link",
+    id: "resources",
+    label: { uk: "Ресурси", en: "Resources" },
+    getHref: (locale) => locale === "uk" ? "/#resources" : "/en/#resources",
+  },
+  {
+    type: "link",
     id: "about",
     label: { uk: "Про мене", en: "About" },
     getHref: (locale) => {

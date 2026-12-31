@@ -1,7 +1,9 @@
 import type { SiteContent } from "@/data/types";
 
+import { destinations } from "./destinations";
+
 const TELEGRAM = "https://t.me/SpiritUrban";
-const HUB = "https://spiriturban.github.io/hub/";
+const HUB = destinations.hub.en;
 
 export const enContent: SiteContent = {
   meta: {
@@ -24,11 +26,15 @@ export const enContent: SiteContent = {
           url: TELEGRAM,
           variant: "primary",
         },
+        {
+          label: "Portfolio",
+          url: destinations.portfolio,
+        },
       ],
       hub: {
         label: "My products",
         title: "Hub of apps and services",
-        text: "Web tools I build and use in my day-to-day work on projects.",
+        text: "Desktop apps and web tools for managing files, code and websites.",
         action: {
           label: "Open the hub",
           url: HUB,
@@ -73,6 +79,10 @@ export const enContent: SiteContent = {
         url: "https://my-transfer.com.ua/",
         variant: "primary",
       },
+    },
+    {
+      type: "resources",
+      locale: "en",
     },
     {
       type: "process",

@@ -100,6 +100,7 @@ export type Block =
   | PainBlock
   | SolutionBlock
   | StatsBlock
+  | { type: "resources"; locale: "uk" | "en" }
   | ProcessBlock
   | PricingBlock
   | TrustBlock

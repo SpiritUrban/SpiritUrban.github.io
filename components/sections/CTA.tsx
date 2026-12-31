@@ -2,7 +2,7 @@ import type { CTABlock } from "@/data/types";
 
 export function CTA({ block }: { block: CTABlock }) {
   return (
-    <section className="section">
+    <section id="mentoring" className="section">
       <div className="container">
         <div className="cta">
           <h2>{block.title}</h2>
